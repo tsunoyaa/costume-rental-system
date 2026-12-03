@@ -1,0 +1,18 @@
+# Thu vien cai dat
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Bien moi truong
+.env
+backend/.env
+frontend/.env
+
+# Thu muc build va file upload
+frontend/build/
+backend/uploads/*
+
+# File he thong
+npm-debug.log*
+.DS_Store
+Thumbs.db
